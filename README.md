@@ -35,3 +35,9 @@ git clone [https://github.com/yigitdonmez/genomic-ancestry-pca.git](https://gith
 pip install -r requirements.txt
 ```
 3. Boru hattını çalıştırmak ve grafikleri (Scree, Scatter, Cumulative Variance) yeniden üretmek için `main.ipynb` dosyasını çalıştırın. *(Not: 5000-SNP'lik ham veri seti, boyut limitleri nedeniyle bu repoya dahil edilmemiştir).*
+
+## ⚠️ Akademik Dürüstlük
+
+Bu depo, bir üniversite dönem projesi için hazırladığım kişisel çalışmamı içermektedir. Kaynak kodlar; **sadece** akademik dönem ve notlandırma süreci resmi olarak sona erdikten sonra portföy gösterimi, açık kaynak paylaşımı ve eğitim amaçlarıyla herkese açık hale getirilmiştir.
+
+Eğer bu veya benzeri bir dersi alan bir lisans öğrencisiyseniz, lütfen kurumunuzun akademik dürüstlük ve intihal (kopya) karşıtı politikalarına saygı gösterin. Bu deponun, ödevleriniz için doğrudan bir kaynak veya kopya materyali olarak kullanılması kesinlikle tavsiye edilmez. Bu kodu kopyalayan veya kötüye kullanan kişilerin karşılaşabileceği hiçbir akademik ceza, disiplin işlemi veya not düşürme durumundan şahsım adına sorumluluk kabul etmiyorum.
